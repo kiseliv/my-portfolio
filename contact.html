@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Vincent Kiseli Mutua</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, Helvetica, sans-serif;}
+
+    body{
+      background:#0f172a;
+      color:#e5e7eb;
+      display:flex;
+      flex-direction:column;
+      min-height:100vh;
+    }
+
+    /* ===== NAVBAR ===== */
+    .header{
+      position:fixed;
+      top:0;
+      width:100%;
+      background:#020617;
+      z-index:100;
+    }
+    .nav{
+      max-width:1100px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:1rem;
+    }
+    .logo{color:#38bdf8;}
+    .nav-links{
+      list-style:none;
+      display:flex;
+      gap:1.5rem;
+    }
+    .nav-links a{
+      text-decoration:none;
+      color:inherit;
+    }
+    .nav-links a:hover,
+    .nav-links a.active{
+      color:#38bdf8;
+    }
+    .menu-toggle{
+      display:none;
+      background:none;
+      border:none;
+      color:#38bdf8;
+      font-size:1.8rem;
+    }
+    @media(max-width:768px){
+      .menu-toggle{display:block;}
+      .nav-links{
+        position:absolute;
+        top:60px;
+        right:20px;
+        background:#020617;
+        flex-direction:column;
+        padding:1rem;
+        border-radius:8px;
+        display:none;
+      }
+      .nav-links.show{display:flex;}
+    }
+
+    /* ===== CONTACT FORM ===== */
+    .container{
+      flex:1;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+      margin-top:90px;
+    }
+
+    form{
+      background:#f5f5f5;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      width:100%;
+      max-width:400px;
+      color:#000;
+    }
+
+    form h2{
+      text-align:center;
+      margin-bottom:15px;
+    }
+
+    form input, form textarea{
+      width:100%;
+      padding:10px;
+      margin:10px 0;
+      border-radius:5px;
+      border:1px solid #ccc;
+    }
+
+    form button{
+      width:100%;
+      padding:10px;
+      background:#333;
+      color:white;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    .success-message{
+      display:none;
+      margin-top:15px;
+      padding:10px;
+      background:#38bdf8;
+      color:#020617;
+      border-radius:6px;
+      text-align:center;
+      font-size:14px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer{
+      background:#020617;
+      text-align:center;
+      padding:1rem;
+    }
+
+    footer a{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      width:38px;
+      height:38px;
+      margin:0 6px;
+      background:#ffffff;
+      color:#020617;
+      border-radius:50%;
+      font-size:18px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    footer a:hover{
+      background:#38bdf8;
+      transform:translateY(-4px);
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="header">
+  <nav class="nav">
+    <h2 class="logo">Vincent</h2>
+    <button class="menu-toggle">☰</button>
+    <ul class="nav-links">
+      <li><a href="home.html" style="color: #38bdf8;">Home</a></li>
+      
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== CONTACT FORM ===== -->
+<div class="container">
+  <form id="contactForm">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+
+    <div class="success-message" id="successMessage">
+      ✅ Your message has been sent successfully!
+    </div>
+  </form>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="social-icons">
+  <!-- WhatsApp -->
+  <a href="https://wa.me/254707865950" target="_blank" style="color: #0f172a;">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Email -->
+  <a href="mailto:kiselivincent@gmail.com" target="_blank" style="color: #0f172a;">
+    <i class="fas fa-envelope"></i>
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/kiseli-vincent-75b8592b6" target="_blank" style="color: #0f172a;">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+
+  <!-- GitHub -->
+  <a href="https://www.github.com/kiselivincent" target="_blank" style="color: #0f172a;">
+    <i class="fab fa-github"></i>
+  </a>
+
+  <!-- Twitter (optional) -->
+  <a href="https://www.twitter.com/@kiseliV5650" target="_blank" style="color: #0f172a;">
+    <i class="fab fa-twitter"></i>
+  </a>
+
+  <!-- Instagram (optional) -->
+  <a href="https://WWW.instagram.com/prince0vince" target="_blank" style="color: #0f172a;">
+    <i class="fab fa-instagram"></i>
+  </a>
+</div>
+
+  <br><br>
+   <p>&copy; 2026 Vincent Kiseli Mutua. All rights reserved.</p>
+</footer>
+
+<script>
+  // Mobile menu
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  menuToggle.addEventListener('click',()=>{
+    navLinks.classList.toggle('show');
+  });
+
+  // Form success message
+  const form = document.getElementById('contactForm');
+  const successMessage = document.getElementById('successMessage');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    successMessage.style.display = 'block';
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
